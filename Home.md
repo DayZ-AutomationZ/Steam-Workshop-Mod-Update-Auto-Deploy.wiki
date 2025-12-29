@@ -19,9 +19,14 @@ a little Christmas present for **DayZ (and other) server owners**.
 
 🎄 **Brought to you by Danny van den Brande**
 
+USE THIS TOOL TOGETHER WITH THE RESTART COMPANION AND ELIMINATE YOUR PBO MISMATCH DOWNTIME FOR 99%!
+🔗 **AutomationZ Restart Delay Companion**  
+[https://github.com/DayZ-AutomationZ/AutomationZ-Restart-Companion/tree/main](https://github.com/DayZ-AutomationZ/AutomationZ-Restart-Companion/tree/main)
+
 
 # AutomationZ Mod Update Auto-Deploy [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/R6R51QD7BU)
 [![Automation_Z_Mod_Update_Auto_Deploy_Dashboard.png](https://i.postimg.cc/zGxm7tkV/Automation_Z_Mod_Update_Auto_Deploy_Dashboard.png)](https://postimg.cc/18VY5K2Q)
+
 **AutomationZ Mod Update Auto-Deploy** is a desktop tool designed to automatically detect Steam Workshop mod updates and deploy them to your server — **without manual uploads, late-night restarts, or players being locked out due to outdated mods**.
 
 Originally built for **DayZ**, this tool works just as well for **Arma**, other modded games, VPS servers, server parks, and any workflow where folders need to stay in sync.
@@ -343,3 +348,4 @@ If you build upon AutomationZ, please consider crediting the original project:
 https://github.com/DayZ-AutomationZ
 
 Thank you for respecting the work and the time behind it.
+
